@@ -1,0 +1,28 @@
+{
+  "name": "cornerpond-automation",
+  "version": "1.0.0",
+  "description": "Automated fish selling script for idle fishing game",
+  "main": "fish-seller.js",
+  "scripts": {
+    "start": "node fish-seller.js",
+    "test": "node test-script.js",
+    "grab": "node coordinate-grabber.js",
+    "live": "node live-coordinates.js",
+    "web": "node web-server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "jimp": "^0.22.12",
+    "robotjs": "^0.6.0",
+    "screenshot-desktop": "^1.15.1",
+    "tesseract.js": "^5.1.1"
+  },
+  "keywords": [
+    "automation",
+    "game",
+    "fishing",
+    "screen-capture"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
